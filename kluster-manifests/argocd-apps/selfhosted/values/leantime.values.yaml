@@ -1,7 +1,7 @@
 ---
 image:
   repository: leantime/leantime
-  tag: 3.5.12@sha256:9fba9c119d5a8f4c53e05fba822ed2d066f7ecfec29d13f218a42aab302a445b
+  tag: 3.19.0@sha256:e5bf25958b1386851f1ec6eb18d4d58aac5b3a7e7ba6035a81d17016d9a64292
 leantime:
   sitename: "Leantime"
   language: "es-ES"
